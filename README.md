@@ -54,6 +54,15 @@ pnpm test
 pnpm dev
 ```
 
+## Japanese support
+
+The CSS package bundles **MakoJP12**, a 12px pixel font covering kana, ASCII, symbols and the JIS X 0208 level-1 kanji (2,965 characters), used as a fallback after Reactor7 so Japanese text renders in the same dot style.
+
+- Source: generated from [BIZ UDGothic](https://github.com/googlefonts/morisawa-biz-ud-mincho) by [pixelfont-jp](https://github.com/densuke/pixelfont-jp) (planned public repository).
+- License: SIL Open Font License 1.1 (see `packages/css/fonts/MakoJP12-OFL.txt`). The font is a derivative of BIZ UDGothic and is not sold by itself.
+- Limitation: kanji with many strokes get crowded at 12px.
+- Demo (planned): https://densuke.github.io/materia-ui/ja.html (`apps/playground/ja.html`)
+
 ## Disclaimer
 
 Unofficial fan-made library. *Final Fantasy VII* is a trademark of Square Enix Holdings Co., Ltd.
