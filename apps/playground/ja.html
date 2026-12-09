@@ -3,7 +3,7 @@
   <head><meta charset="UTF-8" /><title>ja demo</title>
     <script>
       // ?f=<名前> で public/jp の比較用フォントに差し替える。許可リストにある名前だけ受け付ける
-      const ALLOWED = ['MakoJP10_gray', 'MakoJP10_mono', 'MakoJP11_gray', 'MakoJP11_mono', 'MakoJP12_gray', 'MakoJP12_mono']
+      const ALLOWED = ['MakoJP12', 'MakoJP10_gray', 'MakoJP10_mono', 'MakoJP11_gray', 'MakoJP11_mono', 'MakoJP12_gray', 'MakoJP12_mono']
       const f = new URLSearchParams(location.search).get('f')
       if (ALLOWED.includes(f)) {
         const style = document.createElement('style')

@@ -56,12 +56,12 @@ pnpm dev
 
 ## Japanese support
 
-The CSS package bundles **MakoJP12**, a 12px pixel font covering kana, ASCII, symbols and the JIS X 0208 level-1 kanji (2,965 characters), used as a fallback after Reactor7 so Japanese text renders in the same dot style.
+The CSS package bundles **MakoJP12M**, a 12px pixel font covering kana, ASCII, symbols and the JIS X 0208 level-1 kanji (3,329 characters), used as a fallback after Reactor7 so Japanese text renders in the same dot style. Its dot grid matches Reactor7 (1 dot = 2px at 32px).
 
-- Source: generated from [BIZ UDGothic](https://github.com/googlefonts/morisawa-biz-ud-mincho) by [pixelfont-jp](https://github.com/densuke/pixelfont-jp) (planned public repository).
-- License: SIL Open Font License 1.1 (see `packages/css/fonts/MakoJP12-OFL.txt`). The font is a derivative of BIZ UDGothic and is not sold by itself.
-- Limitation: kanji with many strokes get crowded at 12px.
-- Demo (planned): https://densuke.github.io/materia-ui/ja.html (`apps/playground/ja.html`)
+- Source: converted from [PixelMplus12](https://github.com/itouhiro/PixelMplus) by [pixelfont-jp](https://github.com/densuke/pixelfont-jp). Fonts are also available from its [releases](https://github.com/densuke/pixelfont-jp/releases).
+- License: M+ FONT LICENSE (see `packages/css/fonts/MakoJP12M-LICENSE.txt`).
+- Not included: `‖ゕゖヷヸヹヺ` (fall back to the next font).
+- Demo: https://densuke.github.io/materia-ui/ja.html (`apps/playground/ja.html`). Add `?f=MakoJP12` to compare with the BIZ UDGothic-based version.
 
 ## Disclaimer
 
