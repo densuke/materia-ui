@@ -35,6 +35,14 @@
   font-display: block;
 }
 
+@font-face {
+  font-family: "MakoJP12";
+  src: url("./fonts/MakoJP12.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* Ground & 4-corner window gradient (customizable like Config -> Window Color) */
   --mako-ground: #000000;
@@ -53,8 +61,8 @@
   --mako-radius: 6px;
 
   /* Exact FF7 typography: Reactor7 for menu text + bitmap badges & wide digits */
-  --mako-font: "Reactor7", "Reactor7 Fallback", monospace;
-  --mako-font-pixel: "Mako Pixel", "Silkscreen", monospace;
+  --mako-font: "Reactor7", "MakoJP12", "Reactor7 Fallback", monospace;
+  --mako-font-pixel: "Mako Pixel", "MakoJP12", "Silkscreen", monospace;
   --mako-font-num: "Mako Num", "Press Start 2P", monospace;
   --mako-font-size: 32px;
   --mako-line-height: 0.92;
