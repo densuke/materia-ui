@@ -38,6 +38,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         ja: resolve(__dirname, 'ja.html'),
+        fonts: resolve(__dirname, 'fonts.html'),
       },
     },
   },

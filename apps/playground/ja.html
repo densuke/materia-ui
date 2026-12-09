@@ -1,18 +1,64 @@
 <!doctype html>
 <html lang="ja" style="background:#000;color:#f0f0f4">
-  <head><meta charset="UTF-8" /><title>ja demo</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>materia-ui · ファイナルファンタジーVII風 UI ライブラリ(React)</title>
+    <meta
+      name="description"
+      content="1997年の PlayStation 版ファイナルファンタジーVII風の React 19 向け UI コンポーネントライブラリ。shadcn 風の45コンポーネント、6種のウィンドウカラー、Web Audio のメニュー効果音つきです。(日本語版は非公式の移植)"
+    />
+    <meta name="theme-color" content="#000080" />
+    <link rel="canonical" href="https://materia-ui.com" />
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script>
-      // ?f=<名前> で public/jp の比較用フォントに差し替える。許可リストにある名前だけ受け付ける
-      const ALLOWED = ['MakoJP12', 'MakoJP10_gray', 'MakoJP10_mono', 'MakoJP11_gray', 'MakoJP11_mono', 'MakoJP12_gray', 'MakoJP12_mono']
-      const f = new URLSearchParams(location.search).get('f')
-      if (ALLOWED.includes(f)) {
-        const style = document.createElement('style')
-        style.textContent = `@font-face{font-family:"MakoJPx";src:url("jp/${f}.woff2") format("woff2")}:root{--mako-font:"Reactor7","MakoJPx",monospace !important;--mako-font-pixel:"Mako Pixel","MakoJPx",monospace !important}`
-        document.head.appendChild(style)
-      }
-    </script></head>
-  <body style="margin:0;background:#000;color:#f0f0f4">
+      try {
+        var raw = localStorage.getItem('materia-ui:window-corners');
+        if (raw) {
+          var c = JSON.parse(raw);
+          var hex = function (o) {
+            return '#' + [o.r, o.g, o.b].map(function (n) {
+              return Math.max(0, Math.min(255, Math.round(n))).toString(16).padStart(2, '0');
+            }).join('');
+          };
+          var s = document.documentElement.style;
+          if (c && c.tl && c.tr && c.bl && c.br) {
+            s.setProperty('--mako-win-tl', hex(c.tl));
+            s.setProperty('--mako-win-tr', hex(c.tr));
+            s.setProperty('--mako-win-bl', hex(c.bl));
+            s.setProperty('--mako-win-br', hex(c.br));
+          }
+        }
+      } catch (e) {}
+    </script>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://materia-ui.com" />
+    <meta property="og:site_name" content="materia-ui" />
+    <meta property="og:title" content="materia-ui · ファイナルファンタジーVII風 UI ライブラリ(React)" />
+    <meta
+      property="og:description"
+      content="ピクセル再現のFF7風 React コンポーネント45種、6種のウィンドウカラー、Web Audio のメニュー効果音つきです。"
+    />
+    <meta property="og:image" content="https://materia-ui.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="materia-ui: ファイナルファンタジーVII風 UI ライブラリ(React)" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="materia-ui · ファイナルファンタジーVII風 UI ライブラリ(React)" />
+    <meta
+      name="twitter:description"
+      content="ピクセル再現のFF7風 React コンポーネント45種、6種のウィンドウカラー、Web Audio のメニュー効果音つきです。"
+    />
+    <meta name="twitter:image" content="https://materia-ui.com/og.png" />
+  </head>
+  <body style="margin:0;min-height:100vh;background:#000;color:#f0f0f4">
     <div id="root"></div>
-    <script type="module" src="/src/ja.tsx"></script>
+    <script type="module" src="/src/ja/main.tsx"></script>
   </body>
 </html>
